@@ -1,62 +1,62 @@
 {
     "Brahmaparuss": {
-        "Doswiadczenie": "367.308.633 / 367.318.775",
+        "Doswiadczenie": "367.423.298 / 367.490.215",
         "Sila": "4532",
         "Obrona": "4074",
-        "Zwinnosc": "3893",
+        "Zwinnosc": "3894",
         "Wytrzymalosc": "3368",
         "Charyzma": "1517",
-        "Walki": "101.562",
-        "Zrabowane dobra": "451.370.620.662 krwi"
+        "Walki": "101.566",
+        "Zrabowane dobra": "451.467.445.554 krwi"
     },
     "Gawron": {
-        "Doswiadczenie": "226.180.341 / 226.202.105",
+        "Doswiadczenie": "226.180.343 / 226.202.105",
         "Sila": "2766",
         "Obrona": "2744",
         "Zwinnosc": "2539",
         "Wytrzymalosc": "2240",
         "Charyzma": "1637",
-        "Walki": "59.045",
+        "Walki": "59.047",
         "Zrabowane dobra": "283.321.896.737 krwi"
     },
     "lux": {
-        "Doswiadczenie": "205.427.721 / 205.446.910",
-        "Sila": "2566",
+        "Doswiadczenie": "205.833.237 / 205.895.860",
+        "Sila": "2567",
         "Obrona": "3169",
-        "Zwinnosc": "2374",
+        "Zwinnosc": "2376",
         "Wytrzymalosc": "2853",
         "Charyzma": "2067",
-        "Walki": "110.944",
-        "Zrabowane dobra": "263.395.921.511 krwi"
+        "Walki": "110.967",
+        "Zrabowane dobra": "263.720.731.748 krwi"
     },
     "XTurek": {
-        "Doswiadczenie": "737.079.637 / 737.152.960",
+        "Doswiadczenie": "737.383.151 / 737.395.820",
         "Sila": "4701",
         "Obrona": "3500",
         "Zwinnosc": "4043",
         "Wytrzymalosc": "4089",
         "Charyzma": "3003",
         "Walki": "115.632",
-        "Zrabowane dobra": "1.165.537.118.822 mięsa"
+        "Zrabowane dobra": "1.165.839.612.950 mięsa"
     },
     "Viktor": {
-        "Doswiadczenie": "165.700.257 / 165.721.000",
+        "Doswiadczenie": "165.702.207 / 165.721.000",
         "Sila": "3050",
         "Obrona": "3020",
         "Zwinnosc": "2710",
         "Wytrzymalosc": "2516",
         "Charyzma": "1656",
-        "Walki": "55.112",
-        "Zrabowane dobra": "268.662.109.082 krwi"
+        "Walki": "55.121",
+        "Zrabowane dobra": "268.670.494.310 krwi"
     },
     "PEON": {
-        "Doswiadczenie": "251.733.209 / 251.773.175",
+        "Doswiadczenie": "251.740.004 / 251.773.175",
         "Sila": "4875",
         "Obrona": "3510",
         "Zwinnosc": "3067",
         "Wytrzymalosc": "3131",
         "Charyzma": "1984",
-        "Walki": "31.522",
+        "Walki": "31.525",
         "Zrabowane dobra": "388.089.893.102 mięsa"
     }
 }
