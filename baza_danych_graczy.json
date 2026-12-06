@@ -1,26 +1,26 @@
 {
     "Brahmaparuss": {
-        "Doswiadczenie": "371.701.162 / 371.703.040",
+        "Doswiadczenie": "371.701.166 / 371.703.040",
         "Sila": "4532",
         "Obrona": "4080",
         "Zwinnosc": "3914",
         "Wytrzymalosc": "3368",
         "Charyzma": "1518",
-        "Walki": "101.708",
+        "Walki": "101.714",
         "Zrabowane dobra": "455.574.917.018 krwi"
     },
     "Gawron": {
-        "Doswiadczenie": "232.701.733 / 232.705.240",
+        "Doswiadczenie": "232.708.564 / 232.773.465",
         "Sila": "2776",
         "Obrona": "2756",
         "Zwinnosc": "2559",
         "Wytrzymalosc": "2246",
         "Charyzma": "1639",
-        "Walki": "59.150",
+        "Walki": "59.155",
         "Zrabowane dobra": "289.356.851.217 krwi"
     },
     "lux": {
-        "Doswiadczenie": "208.797.320 / 208.858.305",
+        "Doswiadczenie": "208.803.783 / 208.858.305",
         "Sila": "2575",
         "Obrona": "3172",
         "Zwinnosc": "2384",
@@ -30,27 +30,27 @@
         "Zrabowane dobra": "266.257.942.395 krwi"
     },
     "XTurek": {
-        "Doswiadczenie": "747.483.261 / 747.509.870",
-        "Sila": "4721",
+        "Doswiadczenie": "748.086.036 / 748.121.350",
+        "Sila": "4723",
         "Obrona": "3500",
         "Zwinnosc": "4043",
         "Wytrzymalosc": "4089",
         "Charyzma": "3003",
         "Walki": "115.632",
-        "Zrabowane dobra": "1.176.290.074.674 mięsa"
+        "Zrabowane dobra": "1.176.949.978.987 mięsa"
     },
     "Viktor": {
-        "Doswiadczenie": "167.451.679 / 167.452.630",
+        "Doswiadczenie": "167.451.682 / 167.452.630",
         "Sila": "3050",
         "Obrona": "3020",
         "Zwinnosc": "2712",
         "Wytrzymalosc": "2520",
         "Charyzma": "1668",
-        "Walki": "55.312",
+        "Walki": "55.314",
         "Zrabowane dobra": "270.402.875.668 krwi"
     },
     "PEON": {
-        "Doswiadczenie": "257.448.952 / 257.482.055",
+        "Doswiadczenie": "257.455.827 / 257.482.055",
         "Sila": "4875",
         "Obrona": "3527",
         "Zwinnosc": "3069",
