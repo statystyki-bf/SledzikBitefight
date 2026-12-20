@@ -1,26 +1,26 @@
 {
     "Brahmaparuss": {
-        "Doswiadczenie": "371.701.369 / 371.703.040",
+        "Doswiadczenie": "371.701.372 / 371.703.040",
         "Sila": "4532",
         "Obrona": "4080",
         "Zwinnosc": "3914",
         "Wytrzymalosc": "3368",
         "Charyzma": "1518",
-        "Walki": "102.007",
+        "Walki": "102.008",
         "Zrabowane dobra": "455.574.917.018 krwi"
     },
     "Gawron": {
-        "Doswiadczenie": "245.764.969 / 245.777.615",
+        "Doswiadczenie": "245.771.980 / 245.777.615",
         "Sila": "2842",
         "Obrona": "2784",
         "Zwinnosc": "2575",
         "Wytrzymalosc": "2284",
         "Charyzma": "1640",
-        "Walki": "59.384",
+        "Walki": "59.385",
         "Zrabowane dobra": "301.582.210.205 krwi"
     },
     "lux": {
-        "Doswiadczenie": "220.839.462 / 220.853.225",
+        "Doswiadczenie": "220.846.108 / 220.853.225",
         "Sila": "2607",
         "Obrona": "3204",
         "Zwinnosc": "2403",
@@ -50,13 +50,13 @@
         "Zrabowane dobra": "278.841.242.544 krwi"
     },
     "PEON": {
-        "Doswiadczenie": "269.113.729 / 269.165.180",
+        "Doswiadczenie": "269.120.877 / 269.165.180",
         "Sila": "4896",
         "Obrona": "3550",
         "Zwinnosc": "3073",
         "Wytrzymalosc": "3140",
         "Charyzma": "1987",
-        "Walki": "31.636",
-        "Zrabowane dobra": "403.412.328.819 mięsa"
+        "Walki": "31.637",
+        "Zrabowane dobra": "403.412.908.794 mięsa"
     }
 }
