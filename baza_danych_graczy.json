@@ -1,33 +1,33 @@
 {
     "Brahmaparuss": {
-        "Doswiadczenie": "371.701.387 / 371.703.040",
+        "Doswiadczenie": "371.701.391 / 371.703.040",
         "Sila": "4532",
         "Obrona": "4080",
         "Zwinnosc": "3914",
         "Wytrzymalosc": "3368",
         "Charyzma": "1518",
-        "Walki": "102.024",
+        "Walki": "102.026",
         "Zrabowane dobra": "455.574.917.018 krwi"
     },
     "Gawron": {
-        "Doswiadczenie": "247.111.096 / 247.111.530",
-        "Sila": "2843",
+        "Doswiadczenie": "247.662.449 / 247.674.255",
+        "Sila": "2845",
         "Obrona": "2787",
-        "Zwinnosc": "2578",
-        "Wytrzymalosc": "2287",
+        "Zwinnosc": "2579",
+        "Wytrzymalosc": "2289",
         "Charyzma": "1640",
-        "Walki": "59.402",
-        "Zrabowane dobra": "302.778.338.402 krwi"
+        "Walki": "59.407",
+        "Zrabowane dobra": "303.353.622.425 krwi"
     },
     "lux": {
-        "Doswiadczenie": "222.031.014 / 222.051.140",
+        "Doswiadczenie": "222.390.898 / 222.451.170",
         "Sila": "2608",
         "Obrona": "3204",
-        "Zwinnosc": "2408",
+        "Zwinnosc": "2410",
         "Wytrzymalosc": "2902",
         "Charyzma": "2075",
-        "Walki": "112.134",
-        "Zrabowane dobra": "278.517.344.199 krwi"
+        "Walki": "112.172",
+        "Zrabowane dobra": "278.863.753.907 krwi"
     },
     "XTurek": {
         "Doswiadczenie": "763.428.695 / 763.489.600",
@@ -40,23 +40,23 @@
         "Zrabowane dobra": "1.193.156.897.823 mięsa"
     },
     "Viktor": {
-        "Doswiadczenie": "177.744.631 / 177.792.805",
+        "Doswiadczenie": "177.746.655 / 177.792.805",
         "Sila": "3050",
         "Obrona": "3020",
         "Zwinnosc": "2720",
         "Wytrzymalosc": "2525",
         "Charyzma": "1860",
-        "Walki": "55.825",
-        "Zrabowane dobra": "280.478.268.016 krwi"
+        "Walki": "55.862",
+        "Zrabowane dobra": "280.486.966.926 krwi"
     },
     "PEON": {
-        "Doswiadczenie": "270.178.474 / 270.193.355",
+        "Doswiadczenie": "270.630.107 / 270.634.600",
         "Sila": "4896",
-        "Obrona": "3553",
-        "Zwinnosc": "3073",
+        "Obrona": "3554",
+        "Zwinnosc": "3074",
         "Wytrzymalosc": "3140",
         "Charyzma": "1987",
-        "Walki": "31.649",
-        "Zrabowane dobra": "404.343.494.656 mięsa"
+        "Walki": "31.656",
+        "Zrabowane dobra": "404.747.860.355 mięsa"
     }
 }
