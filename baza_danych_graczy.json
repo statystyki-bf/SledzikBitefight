@@ -1,33 +1,33 @@
 {
     "Brahmaparuss": {
-        "Doswiadczenie": "371.701.434 / 371.703.040",
+        "Doswiadczenie": "371.701.439 / 371.703.040",
         "Sila": "4532",
         "Obrona": "4080",
         "Zwinnosc": "3914",
         "Wytrzymalosc": "3368",
         "Charyzma": "1518",
-        "Walki": "102.062",
+        "Walki": "102.066",
         "Zrabowane dobra": "455.574.917.018 krwi"
     },
     "Gawron": {
-        "Doswiadczenie": "250.407.425 / 250.426.720",
-        "Sila": "2848",
-        "Obrona": "2792",
-        "Zwinnosc": "2581",
+        "Doswiadczenie": "251.516.906 / 251.560.335",
+        "Sila": "2854",
+        "Obrona": "2796",
+        "Zwinnosc": "2583",
         "Wytrzymalosc": "2296",
         "Charyzma": "1640",
-        "Walki": "59.465",
-        "Zrabowane dobra": "305.892.727.467 krwi"
+        "Walki": "59.470",
+        "Zrabowane dobra": "307.022.686.695 krwi"
     },
     "lux": {
-        "Doswiadczenie": "225.244.623 / 225.261.430",
-        "Sila": "2612",
-        "Obrona": "3204",
+        "Doswiadczenie": "225.986.154 / 226.000.365",
+        "Sila": "2614",
+        "Obrona": "3207",
         "Zwinnosc": "2423",
-        "Wytrzymalosc": "2905",
+        "Wytrzymalosc": "2907",
         "Charyzma": "2075",
-        "Walki": "112.456",
-        "Zrabowane dobra": "281.498.273.509 krwi"
+        "Walki": "112.495",
+        "Zrabowane dobra": "282.215.959.890 krwi"
     },
     "XTurek": {
         "Doswiadczenie": "763.428.695 / 763.489.600",
@@ -46,17 +46,17 @@
         "Zwinnosc": "2720",
         "Wytrzymalosc": "2529",
         "Charyzma": "1863",
-        "Walki": "55.903",
+        "Walki": "55.906",
         "Zrabowane dobra": "281.386.980.028 krwi"
     },
     "PEON": {
-        "Doswiadczenie": "273.070.122 / 273.141.795",
+        "Doswiadczenie": "273.322.044 / 273.363.570",
         "Sila": "4896",
-        "Obrona": "3563",
+        "Obrona": "3565",
         "Zwinnosc": "3074",
         "Wytrzymalosc": "3140",
         "Charyzma": "1987",
-        "Walki": "31.685",
-        "Zrabowane dobra": "406.839.423.281 mięsa"
+        "Walki": "31.689",
+        "Zrabowane dobra": "407.064.453.521 mięsa"
     }
 }
