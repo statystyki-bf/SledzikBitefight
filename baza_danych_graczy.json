@@ -6,28 +6,28 @@
         "Zwinnosc": "3914",
         "Wytrzymalosc": "3368",
         "Charyzma": "1518",
-        "Walki": "102.075",
+        "Walki": "102.077",
         "Zrabowane dobra": "455.574.917.018 krwi"
     },
     "Gawron": {
-        "Doswiadczenie": "252.577.165 / 252.625.425",
+        "Doswiadczenie": "252.584.273 / 252.625.425",
         "Sila": "2865",
         "Obrona": "2796",
         "Zwinnosc": "2583",
         "Wytrzymalosc": "2296",
         "Charyzma": "1640",
-        "Walki": "59.515",
+        "Walki": "59.520",
         "Zrabowane dobra": "308.033.459.938 krwi"
     },
     "lux": {
-        "Doswiadczenie": "227.267.567 / 227.279.560",
-        "Sila": "2617",
-        "Obrona": "3214",
+        "Doswiadczenie": "227.716.190 / 227.751.750",
+        "Sila": "2618",
+        "Obrona": "3215",
         "Zwinnosc": "2423",
-        "Wytrzymalosc": "2911",
+        "Wytrzymalosc": "2914",
         "Charyzma": "2075",
-        "Walki": "112.612",
-        "Zrabowane dobra": "283.511.274.840 krwi"
+        "Walki": "112.616",
+        "Zrabowane dobra": "284.049.640.121 krwi"
     },
     "XTurek": {
         "Doswiadczenie": "763.428.695 / 763.489.600",
@@ -46,17 +46,17 @@
         "Zwinnosc": "2720",
         "Wytrzymalosc": "2529",
         "Charyzma": "1863",
-        "Walki": "55.927",
+        "Walki": "55.931",
         "Zrabowane dobra": "281.386.980.028 krwi"
     },
     "PEON": {
-        "Doswiadczenie": "274.415.276 / 274.473.810",
-        "Sila": "4896",
-        "Obrona": "3571",
+        "Doswiadczenie": "274.773.833 / 274.844.390",
+        "Sila": "4897",
+        "Obrona": "3572",
         "Zwinnosc": "3074",
         "Wytrzymalosc": "3141",
         "Charyzma": "1987",
         "Walki": "31.704",
-        "Zrabowane dobra": "408.152.253.942 mięsa"
+        "Zrabowane dobra": "408.516.441.228 mięsa"
     }
 }
