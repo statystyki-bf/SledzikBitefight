@@ -6,38 +6,38 @@
         "Zwinnosc": "3914",
         "Wytrzymalosc": "3368",
         "Charyzma": "1518",
-        "Walki": "102.116",
+        "Walki": "102.119",
         "Zrabowane dobra": "455.574.917.018 krwi"
     },
     "Gawron": {
-        "Doswiadczenie": "254.145.077 / 254.191.630",
+        "Doswiadczenie": "254.145.085 / 254.191.630",
         "Sila": "2871",
         "Obrona": "2801",
         "Zwinnosc": "2587",
         "Wytrzymalosc": "2296",
         "Charyzma": "1640",
-        "Walki": "59.651",
+        "Walki": "59.658",
         "Zrabowane dobra": "309.561.330.511 krwi"
     },
     "lux": {
-        "Doswiadczenie": "232.174.301 / 232.227.940",
-        "Sila": "2627",
+        "Doswiadczenie": "232.421.764 / 232.432.435",
+        "Sila": "2628",
         "Obrona": "3220",
-        "Zwinnosc": "2426",
+        "Zwinnosc": "2427",
         "Wytrzymalosc": "2924",
         "Charyzma": "2075",
-        "Walki": "113.051",
-        "Zrabowane dobra": "288.321.353.606 krwi"
+        "Walki": "113.057",
+        "Zrabowane dobra": "288.594.479.415 krwi"
     },
     "XTurek": {
-        "Doswiadczenie": "769.271.151 / 769.308.480",
+        "Doswiadczenie": "769.286.158 / 769.308.480",
         "Sila": "4760",
         "Obrona": "3500",
         "Zwinnosc": "4043",
         "Wytrzymalosc": "4089",
         "Charyzma": "3003",
         "Walki": "115.632",
-        "Zrabowane dobra": "1.199.567.599.374 mięsa"
+        "Zrabowane dobra": "1.199.584.316.008 mięsa"
     },
     "Viktor": {
         "Doswiadczenie": "178.701.660 / 178.748.180",
@@ -46,17 +46,17 @@
         "Zwinnosc": "2720",
         "Wytrzymalosc": "2529",
         "Charyzma": "1863",
-        "Walki": "56.000",
+        "Walki": "56.004",
         "Zrabowane dobra": "281.386.980.028 krwi"
     },
     "PEON": {
-        "Doswiadczenie": "278.951.717 / 279.011.970",
+        "Doswiadczenie": "278.967.089 / 279.011.970",
         "Sila": "4898",
         "Obrona": "3586",
         "Zwinnosc": "3074",
         "Wytrzymalosc": "3141",
         "Charyzma": "1988",
         "Walki": "31.749",
-        "Zrabowane dobra": "412.204.373.500 mięsa"
+        "Zrabowane dobra": "412.206.484.468 mięsa"
     }
 }
